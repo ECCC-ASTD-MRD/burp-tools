@@ -18,6 +18,8 @@ foreach(test ${TESTS_CPP1})
    add_dependencies(test_execs ${test}c)
 endforeach()
 
+add_test(NAME libburpc-doctests COMMAND ${CMAKE_CURRENT_LIST_DIR}/run-rpnpy-doctests.sh ${CMAKE_BINARY_DIR})
+
 # Longer tests
 #foreach(test ${TESTS_CPP2})
 #   add_executable(${test}c ${test}.cpp)

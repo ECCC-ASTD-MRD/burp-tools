@@ -33,3 +33,5 @@ install(FILES ${CMAKE_CURRENT_BINARY_DIR}/libburp_c.a
    ${CMAKE_CURRENT_BINARY_DIR}/libburp_c.so.${LIBBURPC_VERSION}
    ${CMAKE_CURRENT_BINARY_DIR}/libburp_c_shared.so
 TYPE LIB) 
+
+install(DIRECTORY python/rpnpy_burpc_impl DESTINATION lib/python)
