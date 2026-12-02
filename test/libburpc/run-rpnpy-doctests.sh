@@ -6,16 +6,13 @@ if ! [[ -d ${build_dir} ]] ; then
     echo "ERROR: The first argument must be a build directory that exists"
     exit 1
 fi
-. r.load.dot rpn/code-tools/latest/env/inteloneapi-2025.1.0 ; \
 
 repo_root=$(cd -P $(dirname $0)/../.. && pwd)
 
 export CMCCONST=/home/smco502/datafiles/constants
 export ATM_MODEL_DFILES=/fs/ssm/eccc/mrd/rpn/MIG/GEM/d/gem-data/gem-data_4.2.0/gem-data_4.2.0_all/share/data/dfiles
-. r.load.dot /home/phc001/site7/MIG/ENV/rpnpy/4.3.0
 
-# TODO(don't use a thing form Phil's files) tdpack also uses rpnpy.librmn so
-. ssmuse-sh -x /home/phc001/Repositories/gitlab.science.gc.ca/RPN-SI/librmn-rpnpy/localinstall # The one that has rpnpy_librmn_impl
+. r.load.dot /home/sici000/ords/ci_bootstrap/rpnpy/3.0.0
 
 # Make the files available as a package
 export PYTHONPATH=${repo_root}/src/libburpc/python:$PYTHONPATH
