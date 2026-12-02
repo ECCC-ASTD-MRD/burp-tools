@@ -1,4 +1,0 @@
-Traceback (most recent call last):
-  File "/fs/homeu3/eccc/mrd/ords/rpnsi/phc001/Repositories/gitlab.science.gc.ca/RPN-SI/burp-tools/src/libburpc/python/rpnpy/burpc/base.py", line 30, in <module>
-    from rpnpy.burpc import proto as _bp
-ModuleNotFoundError: No module named 'rpnpy.burpc'
