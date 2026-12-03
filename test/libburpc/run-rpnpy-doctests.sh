@@ -1,3 +1,4 @@
+#!/usr/bin/env bash
 
 # NOTE: build dir must be passed in because we can't know where
 # the user will put their build relative to this file.
