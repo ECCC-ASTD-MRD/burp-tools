@@ -18,7 +18,12 @@ foreach(test ${TESTS_CPP1})
    add_dependencies(test_execs ${test}c)
 endforeach()
 
-add_test(NAME libburpc-doctests COMMAND ${CMAKE_CURRENT_LIST_DIR}/run-rpnpy-doctests.sh ${CMAKE_BINARY_DIR})
+if(TARGET burpc-shared)
+    add_test(NAME libburpc-doctests COMMAND ${CMAKE_CURRENT_LIST_DIR}/run-rpnpy-doctests.sh ${CMAKE_BINARY_DIR})
+    add_dependencies(test_execs burpc-shared)
+else()
+    message(WARNING "target burpc-share is not defined, cannot run doctests burpc component of rpnpy")
+endif()
 
 # Longer tests
 #foreach(test ${TESTS_CPP2})
